@@ -1,0 +1,34 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+
+# Nu include baza de date locală
+*.accdb
+*.mdb
+
+# Backup & logs
+*.log
+*.tmp
+
+# Publish profiles
+Properties/PublishProfiles/
+
+# Nu include fișierele generate automat
+*.cache
+*.config
+*.dbmdl
+*.pdb
+
+# Sistem
+Thumbs.db
+ehthumbs.db
+Desktop.ini
